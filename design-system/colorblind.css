@@ -1,0 +1,24 @@
+/* Colorblind Safe Palettes */
+[data-palette="deuteranopia"] {
+  --color-entity-primary: #1f77b4;
+  --color-entity-secondary: #ff7f0e;
+  --color-entity-accent: #2ca02c;
+  --color-energy-kinetic: #1f77b4;
+  --color-energy-potential: #ff7f0e;
+}
+
+[data-palette="protanopia"] {
+  --color-entity-primary: #0072b2;
+  --color-entity-secondary: #e69f00;
+  --color-entity-accent: #56b4e9;
+  --color-energy-kinetic: #0072b2;
+  --color-energy-potential: #e69f00;
+}
+
+[data-palette="tritanopia"] {
+  --color-entity-primary: #d55e00;
+  --color-entity-secondary: #009e73;
+  --color-entity-accent: #cc79a7;
+  --color-energy-kinetic: #d55e00;
+  --color-energy-potential: #009e73;
+}

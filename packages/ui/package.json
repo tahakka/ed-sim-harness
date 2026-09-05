@@ -1,0 +1,14 @@
+{
+  "name": "@simharness/ui",
+  "version": "1.0.0",
+  "description": "Progressive disclosure 3-layer UI, accessible controls, and phenomenon-first layout container",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@simharness/core": "workspace:*"
+  }
+}

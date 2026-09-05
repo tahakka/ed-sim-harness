@@ -1,0 +1,21 @@
+{
+  "name": "@simharness/golden-02-snells-law-refraction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Golden Standard 2: Snell's Law, Total Internal Reflection & Fresnel Optics in SVG",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@simharness/core": "workspace:*",
+    "@simharness/ui": "workspace:*",
+    "@simharness/graph": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}

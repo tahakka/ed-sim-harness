@@ -1,0 +1,29 @@
+layer1_immediate_controls:
+  - id: "timeline"
+    label: "Timeline Toolbar"
+    type: "button"
+    binds_to: "play_pause"
+    order: 1
+  - id: "velocity"
+    label: "Velocity Slider"
+    type: "slider"
+    binds_to: "v"
+    order: 2
+layer2_contextual_controls: []
+layer3_drawer_items:
+  - id: "energy-plot"
+    label: "Energy Plot"
+    category: "graph"
+    component: "SVGPlot"
+    binds_to: ["energy"]
+direct_manipulation: []
+keyboard_navigation:
+  - key: "Space"
+    action: "play_pause"
+    description: "Toggle play/pause"
+  - key: "R"
+    action: "reset"
+    description: "Reset simulation"
+  - key: "D"
+    action: "toggle_drawer"
+    description: "Toggle experiment drawer"

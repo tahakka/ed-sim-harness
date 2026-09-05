@@ -1,0 +1,74 @@
+layer1_immediate_controls:
+  - id: "timeline-toolbar"
+    label: "Timeline Controls"
+    type: "button"
+    binds_to: "play_pause"
+    order: 1
+  - id: "angle-slider"
+    label: "Launch Angle"
+    type: "slider"
+    binds_to: "theta"
+    order: 2
+  - id: "v0-slider"
+    label: "Initial Speed"
+    type: "slider"
+    binds_to: "v0"
+    order: 3
+
+layer2_contextual_controls:
+  - id: "cannon-aim-handle"
+    target_entity: "cannon"
+    label: "Rotate Cannon Barrel"
+    type: "handle"
+    binds_to: "theta"
+  - id: "projectile-badge"
+    target_entity: "projectile"
+    label: "Velocity Readout"
+    type: "numeric_input"
+    binds_to: "v"
+
+layer3_drawer_items:
+  - id: "energy-chart"
+    label: "Mechanical Energy Breakdown"
+    category: "graph"
+    component: "SVGPlot"
+    binds_to: ["ke", "pe", "total_energy"]
+  - id: "air-density-slider"
+    label: "Air Density (kg/m³)"
+    category: "secondary_variable"
+    component: "AccessibleSlider"
+    binds_to: ["air_density"]
+  - id: "mass-slider"
+    label: "Projectile Mass (kg)"
+    category: "secondary_variable"
+    component: "AccessibleSlider"
+    binds_to: ["mass"]
+  - id: "drag-coefficient-slider"
+    label: "Drag Coefficient (Cd)"
+    category: "secondary_variable"
+    component: "AccessibleSlider"
+    binds_to: ["cd"]
+
+direct_manipulation:
+  - entity_id: "cannon-barrel"
+    interaction_type: "rotate"
+    affects_variable: "theta"
+    cursor: "grab"
+    haptic_feedback: true
+
+keyboard_navigation:
+  - key: "Space"
+    action: "play_pause"
+    description: "Launch projectile or pause flight"
+  - key: "R"
+    action: "reset"
+    description: "Clear trajectory and return cannon to ready"
+  - key: "D"
+    action: "toggle_drawer"
+    description: "Open/close experiment drawer with energy graph"
+  - key: "ArrowUp"
+    action: "increase_angle"
+    description: "Increment launch angle by 1 degree"
+  - key: "ArrowDown"
+    action: "decrease_angle"
+    description: "Decrement launch angle by 1 degree"

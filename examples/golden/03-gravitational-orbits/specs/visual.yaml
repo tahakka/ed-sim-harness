@@ -1,0 +1,32 @@
+viewport_budget:
+  min_phenomenon_area_percent: 75
+  max_persistent_panels: 1
+  aspect_ratio_behavior: "responsive_fill"
+
+color_system:
+  primary_token: "#fbbf24" # Golden Sun
+  surface_token: "#0f172a" # Deep space
+  canvas_background: "#050811"
+  high_contrast_support: true
+  colorblind_safe_palette: true
+
+visual_vectors:
+  - physical_quantity: "orbital_velocity"
+    unit: "km/s"
+    pixels_per_unit: 1.2
+    color_token: "#38bdf8"
+    show_arrow_head: true
+
+coordinate_system:
+  origin: "center"
+  x_axis:
+    label: "X (AU)"
+    unit: "AU"
+    positive_direction: "right"
+  y_axis:
+    label: "Y (AU)"
+    unit: "AU"
+    positive_direction: "up"
+  z_axis:
+    label: "Z (AU)"
+    unit: "AU"

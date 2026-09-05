@@ -1,0 +1,14 @@
+{
+  "name": "@simharness/schemas",
+  "version": "1.0.0",
+  "description": "Zod canonical schemas and TypeScript types for Teacher Simulation Harness",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  }
+}

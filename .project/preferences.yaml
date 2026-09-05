@@ -1,0 +1,16 @@
+code_style:
+  language: "typescript"
+  bundler: "vite"
+  style_system: "native_css_custom_properties"
+pedagogy:
+  default_disclosure_layers: 3
+  hint_delay_seconds: 15
+  show_units_always: true
+visual:
+  default_theme: "system"
+  high_contrast_support: true
+  min_phenomenon_area_ratio: 0.70
+testing:
+  unit_runner: "vitest"
+  e2e_runner: "playwright"
+  screenshot_diff_threshold: 0.02

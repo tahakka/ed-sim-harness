@@ -1,0 +1,46 @@
+domain: "classical_mechanics"
+governing_equations:
+  - id: "eq-linear-motion"
+    name: "Linear Constant Velocity"
+    latex: "x(t) = x_0 + v t"
+    description: "Distance under constant velocity"
+variables:
+  - id: "v"
+    name: "Velocity"
+    symbol: "v"
+    unit: "m/s"
+    type: "independent"
+    default_value: 10
+    min: 1
+    max: 50
+    description: "Particle horizontal speed"
+  - id: "x"
+    name: "Position"
+    symbol: "x"
+    unit: "m"
+    type: "dependent"
+    default_value: 0
+    description: "Particle position"
+invariants:
+  - id: "inv-velocity-const"
+    name: "Constant Velocity in Zero Force Field"
+    type: "custom"
+    expression: "dv/dt = 0"
+    tolerance_percent: 0.1
+benchmarks:
+  - id: "bm-linear-1s"
+    name: "1 Second Travel"
+    inputs:
+      v: 10
+      t: 1
+    expected_outputs:
+      x: 10
+    tolerance_percent: 0.1
+monotonicity_rules:
+  - id: "mono-x-v"
+    independent_var: "v"
+    dependent_var: "x"
+    relation: "strictly_increasing"
+numerical_method:
+  integrator: "analytical"
+  dt_seconds: 0.016

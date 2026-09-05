@@ -1,0 +1,42 @@
+cognitive_load_strategy: "progressive_disclosure"
+target_audience:
+  grade_level: "High School (Grades 11-12) / AP Physics"
+  prior_knowledge:
+    - "Wave speed relationship (v = c / n)"
+    - "Trigonometric functions (sine and arcsine)"
+
+scaffolding_stages:
+  - id: "stage-1"
+    title: "Light Entering Denser Medium"
+    instruction: "Keep Medium 1 as Air (n=1.0) and Medium 2 as Glass (n=1.5). Observe how the ray bends toward the normal."
+    active_variables: ["theta1"]
+    goal: "Discover that theta2 is strictly smaller than theta1 when entering a denser medium."
+    success_criteria: "Student measures refracted angle at 3 different incident angles."
+
+  - id: "stage-2"
+    title: "Light Exiting Denser Medium & TIR"
+    instruction: "Switch Medium 1 to Glass (n=1.5) and Medium 2 to Air (n=1.0). Slowly increase the incident angle past 40 degrees."
+    active_variables: ["theta1", "n1", "n2"]
+    goal: "Observe the critical angle (approx 41.8°) and sudden transition to 100% Total Internal Reflection."
+    success_criteria: "Student identifies the exact angle where the refracted beam disappears."
+
+misconceptions:
+  - id: "misc-tir-direction"
+    misconception: "Total Internal Reflection can occur when traveling from air into glass."
+    trigger_condition: "n1 < n2 and tir_searched == true"
+    intervention_text: "Total Internal Reflection is physically impossible when entering a denser medium (n1 < n2)! The refracted angle theta2 is always smaller than theta1, so it can never reach 90 degrees."
+
+  - id: "misc-angle-reference"
+    misconception: "The angle of incidence is measured from the surface boundary instead of the normal."
+    trigger_condition: "protractor_opened == true"
+    intervention_text: "In optics, all angles of incidence, reflection, and refraction are strictly measured relative to the normal (perpendicular dashed line)."
+
+default_student_view:
+  max_visible_controls: 3
+  show_graph_default: false
+  allow_direct_manipulation: true
+
+teacher_mode_features:
+  - "numerical_readout"
+  - "fresnel_intensity_monitor"
+  - "cauchy_dispersion_toggle"

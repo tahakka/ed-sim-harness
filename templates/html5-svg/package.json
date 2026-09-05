@@ -1,0 +1,20 @@
+{
+  "name": "@simharness/template-html5-svg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter template for SVG-based optics, diagrams, and vector simulations",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@simharness/core": "workspace:*",
+    "@simharness/ui": "workspace:*",
+    "@simharness/graph": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}

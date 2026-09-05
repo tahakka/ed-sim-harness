@@ -1,0 +1,11 @@
+{
+  "name": "@simharness/core",
+  "version": "1.0.0",
+  "description": "Deterministic physics loop, numerical integrators, SI units, and math primitives",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  }
+}

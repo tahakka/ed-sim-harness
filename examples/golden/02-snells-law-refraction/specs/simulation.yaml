@@ -1,0 +1,16 @@
+id: "golden-02-snells-law-refraction"
+title: "Snell's Law of Refraction & Total Internal Reflection"
+version: "1.0.0"
+subject: "physics"
+topic: "Geometric Optics & Dielectric Waveguides"
+target_grade_level: "High School (Grades 11-12) / AP Physics"
+renderer: "html5_svg"
+description: "A precision vector SVG simulation of electromagnetic ray propagation across flat dielectric boundaries. Demonstrates Snell's Law, critical angle phenomena, Total Internal Reflection (TIR), and polarization-averaged Fresnel reflection/transmission intensities."
+learning_objectives:
+  - "Formulate and verify Snell's Law (n1 * sin(theta1) = n2 * sin(theta2)) across arbitrary refractive media."
+  - "Determine the physical conditions required for Total Internal Reflection (n1 > n2 and theta1 >= theta_c)."
+  - "Observe how reflected vs refracted beam intensities vary continuously according to Fresnel equations."
+status: "released"
+authors:
+  - "Teacher Simulation Harness Authoring Team"
+created_at: "2026-09-05"

@@ -1,0 +1,27 @@
+simulation_id: "golden-02-snells-law-refraction"
+enabled_gates:
+  - "G0"
+  - "G1"
+  - "G2"
+  - "G3"
+  - "G4"
+  - "G5"
+  - "G6"
+  - "G7"
+
+science_tests:
+  run_conservation_checks: true
+  run_boundary_tests: true
+  run_monotonicity_tests: true
+  max_energy_drift_percent: 0.1
+
+ui_tests:
+  enforce_70_percent_phenomenon: true
+  max_persistent_controls: 3
+  check_wcag_contrast: true
+  check_keyboard_accessibility: true
+
+performance_tests:
+  min_fps: 60
+  max_memory_mb: 80
+  max_bundle_size_kb: 200

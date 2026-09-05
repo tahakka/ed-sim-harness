@@ -1,0 +1,34 @@
+viewport_budget:
+  min_phenomenon_area_percent: 75
+  max_persistent_panels: 1
+  aspect_ratio_behavior: "responsive_fill"
+
+color_system:
+  primary_token: "#2563eb"
+  surface_token: "#ffffff"
+  canvas_background: "#f8fafc"
+  high_contrast_support: true
+  colorblind_safe_palette: true
+
+visual_vectors:
+  - physical_quantity: "velocity"
+    unit: "m/s"
+    pixels_per_unit: 2.5
+    color_token: "#2563eb"
+    show_arrow_head: true
+  - physical_quantity: "drag_force"
+    unit: "N"
+    pixels_per_unit: 1.5
+    color_token: "#dc2626"
+    show_arrow_head: true
+
+coordinate_system:
+  origin: "bottom_left"
+  x_axis:
+    label: "Ground Range"
+    unit: "m"
+    positive_direction: "right"
+  y_axis:
+    label: "Altitude"
+    unit: "m"
+    positive_direction: "up"

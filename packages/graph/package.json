@@ -1,0 +1,11 @@
+{
+  "name": "@simharness/graph",
+  "version": "1.0.0",
+  "description": "Zero-dependency scientific SVG plotting component for experiment drawer",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  }
+}

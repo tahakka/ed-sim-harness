@@ -1,0 +1,24 @@
+cognitive_load_strategy: "progressive_disclosure"
+target_audience:
+  grade_level: "High School"
+  prior_knowledge:
+    - "Basic concept of velocity and distance"
+scaffolding_stages:
+  - id: "stage-1"
+    title: "Initial Observation"
+    instruction: "Press Play to observe particle motion at constant speed."
+    active_variables: ["v"]
+    goal: "Notice that position increases linearly with time."
+    success_criteria: "Particle completes one full cycle."
+misconceptions:
+  - id: "misc-constant-speed"
+    misconception: "Objects require ongoing force to stay in motion at constant velocity."
+    trigger_condition: "v > 0 and F == 0"
+    intervention_text: "Newton's First Law: In the absence of friction, an object maintains its velocity without any applied force."
+default_student_view:
+  max_visible_controls: 3
+  show_graph_default: false
+  allow_direct_manipulation: true
+teacher_mode_features:
+  - "numerical_readout"
+  - "pause_step_controls"

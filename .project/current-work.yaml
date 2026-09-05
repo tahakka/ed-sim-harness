@@ -1,0 +1,28 @@
+phase: Active Development
+active_task: "Switched focus to simulation: 01-projectile-motion"
+completed_tasks: &a1
+  - "Phase 0: Initialized git repository, pnpm monorepo workspace, tsconfig,
+    harness.yaml, AGENT_POLICY.md, AGENT_BOOTSTRAP.md, .project/ state, and 9
+    canonical Zod schemas in harness/schemas/"
+  - "Phase 1: Implemented shared runtime packages (@simharness/core,
+    @simharness/ui, @simharness/graph) and design system tokens/layout"
+  - "Phase 2: Created starter templates (html5-2d-canvas, html5-svg,
+    webxr-three), automated validation gates (G0-G7), simharness CLI suite with
+    16 commands, and Golden Example 1 (Projectile Motion with RK4 & drag)"
+  - "Phase 3: Implemented context packs ingestion engine with authority
+    hierarchy resolver, sample course pack, and Golden Example 2 (Snell's Law &
+    TIR in SVG)"
+  - "Phase 4: Built @simharness/xr WebXR runtime with 90 FPS budget profiler,
+    spatial controller, and Golden Example 3 (Gravitational Orbits in 3D/WebXR)"
+  - "Phase 5: Created 13 agent skills in agents/skills/, multi-agent adapters
+    (.cursorrules, CLAUDE.md), and knowledge base reference guides"
+pending_tasks: &a2 []
+blockers: []
+timestamp: 2026-09-05T11:29:37.239Z
+projects_history:
+  02-snells-law-refraction:
+    phase: Active Development
+    active_task: "Switched focus to simulation: 02-snells-law-refraction"
+    completed_tasks: *a1
+    pending_tasks: *a2
+    timestamp: 2026-09-05T11:29:37.238Z

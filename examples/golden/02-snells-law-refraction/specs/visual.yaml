@@ -1,0 +1,24 @@
+viewport_budget:
+  min_phenomenon_area_percent: 75
+  max_persistent_panels: 1
+  aspect_ratio_behavior: "responsive_fill"
+
+color_system:
+  primary_token: "#ef4444" # Red laser
+  surface_token: "#ffffff"
+  canvas_background: "#f8fafc"
+  high_contrast_support: true
+  colorblind_safe_palette: true
+
+visual_vectors: []
+
+coordinate_system:
+  origin: "center"
+  x_axis:
+    label: "Interface Boundary"
+    unit: "mm"
+    positive_direction: "right"
+  y_axis:
+    label: "Normal Axis"
+    unit: "mm"
+    positive_direction: "up"

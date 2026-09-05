@@ -1,0 +1,68 @@
+layer1_immediate_controls:
+  - id: "timeline-toolbar"
+    label: "Timeline Controls"
+    type: "button"
+    binds_to: "play_pause"
+    order: 1
+  - id: "speed-slider"
+    label: "Orbital Speed (km/s)"
+    type: "slider"
+    binds_to: "v0"
+    order: 2
+  - id: "radius-slider"
+    label: "Orbital Distance (AU)"
+    type: "slider"
+    binds_to: "r0"
+    order: 3
+
+layer2_contextual_controls:
+  - id: "planet-spatial-handle"
+    target_entity: "planet"
+    label: "Spatial Grab / Drag Planet"
+    type: "handle"
+    binds_to: "position"
+  - id: "velocity-vector-handle"
+    target_entity: "velocity_arrow"
+    label: "Adjust Velocity Vector"
+    type: "handle"
+    binds_to: "v0"
+
+layer3_drawer_items:
+  - id: "energy-orbital-plot"
+    label: "Orbital Energy (Kinetic + Potential = Total)"
+    category: "graph"
+    component: "SVGPlot"
+    binds_to: ["ke", "pe", "total_energy"]
+  - id: "star-mass-slider"
+    label: "Star Mass (M_sun)"
+    category: "secondary_variable"
+    component: "AccessibleSlider"
+    binds_to: ["M"]
+  - id: "orbit-trail-toggle"
+    label: "Show Keplerian Ellipse Trace"
+    category: "tool"
+    component: "Toggle"
+    binds_to: ["show_trail"]
+
+direct_manipulation:
+  - entity_id: "planet"
+    interaction_type: "spatial_grab_6dof"
+    affects_variable: "r0"
+    cursor: "grab"
+    haptic_feedback: true
+  - entity_id: "velocity_arrow"
+    interaction_type: "pull_vector"
+    affects_variable: "v0"
+    cursor: "pointer"
+    haptic_feedback: true
+
+keyboard_navigation:
+  - key: "Space"
+    action: "play_pause"
+    description: "Start/pause orbital motion"
+  - key: "R"
+    action: "reset"
+    description: "Reset orbit to initial radius"
+  - key: "D"
+    action: "toggle_drawer"
+    description: "Toggle experiment drawer with energy graph"

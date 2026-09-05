@@ -1,0 +1,9 @@
+name: teacher-simulation-harness
+version: 1.0.0
+description: Master harness for educational science simulation authoring
+active_project: 01-projectile-motion
+platform_targets:
+  - html5_canvas
+  - html5_svg
+  - webxr
+repository_mode: monorepo

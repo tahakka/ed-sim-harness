@@ -1,0 +1,50 @@
+cognitive_load_strategy: "progressive_disclosure"
+target_audience:
+  grade_level: "High School (Grades 11-12) / Introductory Astronomy"
+  prior_knowledge:
+    - "Circular motion and centripetal acceleration (v^2 / r)"
+    - "Newton's Law of Universal Gravitation"
+    - "Conservation of Energy"
+
+scaffolding_stages:
+  - id: "stage-1"
+    title: "Stable Circular Orbit"
+    instruction: "Launch the planet with circular velocity at 1.0 AU. Observe the circular trajectory."
+    active_variables: ["v0"]
+    goal: "Verify that at v0 = 29.8 km/s, distance r remains constant."
+    success_criteria: "Orbit completes 1 full revolution."
+
+  - id: "stage-2"
+    title: "Elliptical Orbits & Kepler's Second Law"
+    instruction: "Increase speed to 35 km/s. Observe the eccentric orbit and how the planet accelerates near perihelion."
+    active_variables: ["v0", "M"]
+    goal: "Understand that angular momentum conservation causes faster motion near perihelion."
+    success_criteria: "Student measures speed difference between perihelion and aphelion."
+
+  - id: "stage-3"
+    title: "Escape Velocity"
+    instruction: "Increase speed above escape velocity (approx 42.1 km/s) to observe the parabolic/hyperbolic escape trajectory."
+    active_variables: ["v0"]
+    goal: "Discover that when kinetic energy exceeds gravitational binding energy (E > 0), the planet never returns."
+    success_criteria: "Planet escapes beyond 5 AU."
+
+misconceptions:
+  - id: "misc-orbit-speed-mass"
+    misconception: "Heavier planets must travel faster to maintain the same orbit."
+    trigger_condition: "planet_mass_changed == true"
+    intervention_text: "According to Newton's Second Law (F = ma = G*M*m/r²), the planet's mass 'm' cancels out completely! Orbital velocity depends exclusively on the central star's mass 'M' and the orbital radius 'r'."
+
+  - id: "misc-zero-gravity-orbit"
+    misconception: "There is no gravity in orbit."
+    trigger_condition: "orbit_started == true"
+    intervention_text: "Astronauts and satellites are NOT in zero gravity; they are in constant free-fall around the central body. Gravity provides the indispensable centripetal force keeping them in orbit!"
+
+default_student_view:
+  max_visible_controls: 3
+  show_graph_default: false
+  allow_direct_manipulation: true
+
+teacher_mode_features:
+  - "numerical_readout"
+  - "angular_momentum_vector_display"
+  - "energy_conservation_monitor"

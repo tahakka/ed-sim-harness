@@ -1,0 +1,31 @@
+{
+  "name": "teacher-simulation-harness-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Teacher Simulation Harness — Monorepo for educational simulation authoring and validation",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm --filter \"./packages/*\" --filter \"./tools/*\" run build",
+    "test": "vitest run",
+    "test:schemas": "vitest run harness/schemas",
+    "test:core": "vitest run packages/core",
+    "test:ui": "vitest run packages/ui",
+    "test:graph": "vitest run packages/graph",
+    "test:cli": "vitest run tools/cli",
+    "test:e2e": "playwright test",
+    "simharness": "tsx tools/cli/src/bin.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@playwright/test": "^1.50.1",
+    "commander": "^13.1.0",
+    "playwright": "^1.50.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.2"
+  },
+  "packageManager": "pnpm@11.20.0"
+}

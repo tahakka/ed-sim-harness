@@ -1,0 +1,66 @@
+version: "1.0.0"
+
+# Authority Hierarchy for Conflict Resolution
+# Higher index overrides lower index, EXCEPT scientific validity cannot be overridden.
+authority_order:
+  - llm_general_knowledge
+  - harness_defaults
+  - validated_scientific_references
+  - teacher_materials
+  - curriculum_scope_authority
+  - approved_teacher_decisions
+
+# UI/UX Constraints & Heuristics
+ui_rules:
+  phenomenon_area_min_percent: 70
+  persistent_controls_max: 5
+  persistent_panels_max: 1
+  graph_hidden_by_default: true
+  direct_manipulation_priority: true
+
+# Tolerances for Scientific Invariants & Benchmarks
+tolerances:
+  energy_conservation_relative_error: 0.005 # 0.5%
+  momentum_conservation_relative_error: 0.005
+  numerical_benchmark_relative_error: 0.01 # 1.0%
+
+# Gate Configurations (G0 - G7)
+gates:
+  G0_requirements:
+    enabled: true
+    blocking: true
+  G1_scientific_model:
+    enabled: true
+    blocking: true
+  G2_pedagogy:
+    enabled: true
+    blocking: true
+  G3_simulation_core:
+    enabled: true
+    blocking: true
+  G4_interaction:
+    enabled: true
+    blocking: true
+  G5_visual_a11y:
+    enabled: true
+    blocking: true
+  G6_performance_xr:
+    enabled: true
+    blocking: true
+    min_fps_html5: 60
+    min_fps_xr: 90
+    max_frame_time_ms_xr: 11.1
+  G7_release:
+    enabled: true
+    blocking: true
+
+# Allowed Dependencies Baseline
+allowed_dependencies:
+  runtime:
+    - "@simharness/core"
+    - "@simharness/ui"
+    - "@simharness/graph"
+    - "@simharness/xr"
+    - "three"
+    - "@dimforge/rapier3d-compat"
+    - "@dimforge/rapier2d"

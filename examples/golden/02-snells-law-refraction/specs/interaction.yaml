@@ -1,0 +1,71 @@
+layer1_immediate_controls:
+  - id: "angle-slider"
+    label: "Angle of Incidence (θ₁)"
+    type: "slider"
+    binds_to: "theta1"
+    order: 1
+  - id: "n1-select"
+    label: "Medium 1"
+    type: "select"
+    binds_to: "n1"
+    order: 2
+  - id: "n2-select"
+    label: "Medium 2"
+    type: "select"
+    binds_to: "n2"
+    order: 3
+
+layer2_contextual_controls:
+  - id: "laser-rotate-handle"
+    target_entity: "laser_source"
+    label: "Drag to Rotate Laser"
+    type: "handle"
+    binds_to: "theta1"
+  - id: "boundary-height-handle"
+    target_entity: "interface_boundary"
+    label: "Adjust Interface Height"
+    type: "handle"
+    binds_to: "boundary_y"
+
+layer3_drawer_items:
+  - id: "intensity-curve"
+    label: "Fresnel Reflection vs Angle Curve"
+    category: "graph"
+    component: "SVGPlot"
+    binds_to: ["reflectance", "transmittance"]
+  - id: "protractor-toggle"
+    label: "Show Circular Protractor Tool"
+    category: "tool"
+    component: "Toggle"
+    binds_to: ["show_protractor"]
+  - id: "custom-n1-slider"
+    label: "Custom n₁ Refractive Index"
+    category: "secondary_variable"
+    component: "AccessibleSlider"
+    binds_to: ["n1"]
+  - id: "custom-n2-slider"
+    label: "Custom n₂ Refractive Index"
+    category: "secondary_variable"
+    component: "AccessibleSlider"
+    binds_to: ["n2"]
+
+direct_manipulation:
+  - entity_id: "laser_source"
+    interaction_type: "rotate"
+    affects_variable: "theta1"
+    cursor: "grab"
+    haptic_feedback: true
+
+keyboard_navigation:
+  - key: "Space"
+    action: "play_pause"
+    description: "Toggle laser beam on/off"
+  - key: "ArrowLeft"
+    action: "decrease_angle"
+    description: "Decrement incident angle by 0.5 degrees"
+  - key: "ArrowRight"
+    action: "increase_angle"
+    description: "Increment incident angle by 0.5 degrees"
+  - key: "D"
+    action: "toggle_drawer"
+    description: "Toggle experiment drawer with intensity graph"

@@ -1,0 +1,22 @@
+{
+  "name": "@simharness/cli",
+  "version": "1.0.0",
+  "description": "simharness CLI for simulation scaffolding, validation gates, decision management, and release audits",
+  "type": "module",
+  "bin": {
+    "simharness": "./src/bin.ts"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@simharness/schemas": "workspace:*",
+    "@simharness/core": "workspace:*",
+    "commander": "^13.1.0",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}

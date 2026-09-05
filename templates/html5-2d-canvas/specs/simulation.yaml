@@ -1,0 +1,11 @@
+id: "template-html5-canvas"
+title: "2D Canvas Simulation Template"
+version: "1.0.0"
+subject: "physics"
+topic: "Kinematics"
+target_grade_level: "High School"
+renderer: "html5_canvas"
+description: "Starter template for 2D Canvas educational simulations with deterministic loop and 3-layer progressive disclosure."
+learning_objectives:
+  - "Observe physical motion under parameterized initial conditions"
+status: "in_development"

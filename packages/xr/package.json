@@ -1,0 +1,15 @@
+{
+  "name": "@simharness/xr",
+  "version": "1.0.0",
+  "description": "WebXR session management, 6-DoF spatial controllers, frame profiler, and 2D fallback",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@simharness/core": "workspace:*",
+    "@simharness/ui": "workspace:*"
+  }
+}

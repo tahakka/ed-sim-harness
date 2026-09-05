@@ -1,0 +1,16 @@
+id: "golden-01-projectile-motion"
+title: "Projectile Motion with Aerodynamic Drag & Energy Conservation"
+version: "1.0.0"
+subject: "physics"
+topic: "Two-Dimensional Kinematics & Fluid Resistance"
+target_grade_level: "High School (Grades 11-12) / Introductory University"
+renderer: "html5_canvas"
+description: "An authentic, rigorous simulation of projectile dynamics under constant gravitational acceleration and optional quadratic atmospheric drag. Demonstrates trajectory asymmetry, terminal velocity effects, and mechanical energy dissipation."
+learning_objectives:
+  - "Demonstrate independence of horizontal and vertical kinematic components in a vacuum."
+  - "Discover why quadratic drag induces trajectory asymmetry and shifts the optimal launch angle below 45 degrees."
+  - "Verify mechanical energy conservation in vacuum and energy dissipation into thermal work under air resistance."
+status: "released"
+authors:
+  - "Teacher Simulation Harness Authoring Team"
+created_at: "2026-09-05"

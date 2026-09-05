@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@simharness/core": ["packages/core/src/index.ts"],
+      "@simharness/core/*": ["packages/core/src/*"],
+      "@simharness/ui": ["packages/ui/src/index.ts"],
+      "@simharness/ui/*": ["packages/ui/src/*"],
+      "@simharness/graph": ["packages/graph/src/index.ts"],
+      "@simharness/graph/*": ["packages/graph/src/*"],
+      "@simharness/xr": ["packages/xr/src/index.ts"],
+      "@simharness/xr/*": ["packages/xr/src/*"],
+      "@simharness/schemas": ["harness/schemas/src/index.ts"],
+      "@simharness/schemas/*": ["harness/schemas/src/*"]
+    }
+  }
+}

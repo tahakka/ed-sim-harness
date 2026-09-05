@@ -1,0 +1,44 @@
+cognitive_load_strategy: "progressive_disclosure"
+target_audience:
+  grade_level: "High School (Grades 11-12) / AP Physics"
+  prior_knowledge:
+    - "1D Kinematics and Newton's Second Law (F = ma)"
+    - "Trigonometric vector components (cos, sin)"
+    - "Mechanical Work and Kinetic Energy (1/2 m v^2)"
+
+scaffolding_stages:
+  - id: "stage-1"
+    title: "Vacuum Baseline"
+    instruction: "Launch the projectile at various angles with air resistance disabled. Find the angle that yields maximum range."
+    active_variables: ["theta", "v0"]
+    goal: "Verify that 45 degrees yields maximum range in a vacuum."
+    success_criteria: "Student launches at 30, 45, and 60 degrees."
+
+  - id: "stage-2"
+    title: "Introducing Atmospheric Drag"
+    instruction: "Open the Experiment Drawer and enable sea-level air resistance. Compare the new trajectory with the vacuum path."
+    active_variables: ["air_density", "mass"]
+    goal: "Observe trajectory asymmetry (steeper descent) and shift in optimal launch angle."
+    success_criteria: "Student discovers optimal angle drops below 45 degrees with drag."
+
+misconceptions:
+  - id: "misc-mass-in-vacuum"
+    misconception: "Heavier objects travel farther or fall faster in a vacuum."
+    trigger_condition: "air_density == 0 and mass_changed == true"
+    intervention_text: "In a vacuum, gravitational acceleration is independent of mass (g = 9.81 m/s²). The trajectory and landing point remain identical regardless of projectile mass!"
+
+  - id: "misc-symmetric-trajectory"
+    misconception: "Projectiles always trace a symmetric parabola even with air resistance."
+    trigger_condition: "air_density > 0 and impact == true"
+    intervention_text: "Notice that quadratic drag causes the descending path to be noticeably steeper than the ascent. The trajectory is no longer a symmetric parabola."
+
+default_student_view:
+  max_visible_controls: 3
+  show_graph_default: false
+  allow_direct_manipulation: true
+
+teacher_mode_features:
+  - "numerical_readout"
+  - "energy_drift_monitor"
+  - "pause_step_controls"
+  - "variable_override"

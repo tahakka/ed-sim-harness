@@ -1,0 +1,16 @@
+id: "golden-03-gravitational-orbits"
+title: "Gravitational Orbits & Keplerian Dynamics in WebXR"
+version: "1.0.0"
+subject: "astronomy"
+topic: "Celestial Mechanics & Gravitational Potential Wells"
+target_grade_level: "High School (Grades 11-12) / University Introductory Astronomy"
+renderer: "webxr"
+description: "An authentic 3D spatial simulation of orbital mechanics under Newtonian gravitation. Enables immersive VR exploration or responsive 2D fallback, proving Kepler's Three Laws, conservation of angular momentum, and orbital energy states (bound ellipses vs unbound hyperbolas)."
+learning_objectives:
+  - "Demonstrate Kepler's Third Law (T^2 proportional to a^3) through empirical orbital timing."
+  - "Verify conservation of angular momentum (L = r x p = const) and Kepler's Equal Area Law in eccentric orbits."
+  - "Interact spatially with orbital velocity vectors in 3D WebXR or via 2D desktop touch/orbit controls."
+status: "released"
+authors:
+  - "Teacher Simulation Harness Authoring Team"
+created_at: "2026-09-05"
