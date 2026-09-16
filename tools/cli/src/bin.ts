@@ -53,9 +53,10 @@ program
 // new
 program
   .command("new <name>")
-  .description("Scaffold a new educational simulation project from a template")
+  .description("Scaffold a new educational simulation project (from scratch or template)")
   .option("-t, --template <template>", "Template type: html5-2d-canvas, html5-svg, webxr-three", "html5-2d-canvas")
-  .action((name, options) => createNewProject(name, options.template));
+  .option("-b, --blank", "Scaffold minimal blank skeleton without template boilerplate", false)
+  .action((name, options) => createNewProject(name, options.template, options.blank));
 
 // plan
 program

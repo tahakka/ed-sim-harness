@@ -1,0 +1,11 @@
+id: "template-blank"
+title: "Blank Simulation Project"
+version: "1.0.0"
+subject: "physics"
+topic: "General Sciences"
+target_grade_level: "High School"
+renderer: "html5_canvas"
+description: "Blank educational simulation project created from scratch with @simharness/core."
+learning_objectives:
+  - "Observe and explore the phenomenon through guided interactive inquiry"
+status: "in_development"

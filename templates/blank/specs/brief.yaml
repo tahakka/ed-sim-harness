@@ -1,0 +1,14 @@
+id: "brief-blank"
+title: "Educational Simulation Brief"
+subject: "physics"
+topic: "Physical Sciences"
+target_grade_level: "High School"
+teacher_idea: "Initial conceptual idea from teacher interview."
+core_phenomenon: "Main observable behavior in the phenomenon viewport."
+primary_learning_goal: "Understand the relationship between physical variables through inquiry."
+student_misconceptions:
+  - "Common misconception to address through guided inquiry"
+constraints:
+  - "Direct manipulation must be provided for primary interactive element"
+  - "Maintain >= 70% viewport area for phenomenon"
+suggested_renderer: "html5_canvas"

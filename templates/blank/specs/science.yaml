@@ -1,0 +1,36 @@
+domain: "classical_mechanics"
+governing_equations:
+  - id: "eq-core"
+    name: "Core Phenomenon Equation"
+    latex: "y = f(x)"
+    description: "Fundamental mathematical relationship of the phenomenon"
+variables:
+  - id: "param"
+    name: "Independent Parameter"
+    symbol: "p"
+    unit: "dimensionless"
+    type: "independent"
+    default_value: 1
+    min: 0
+    max: 10
+    description: "Primary adjustable independent parameter"
+  - id: "output"
+    name: "Observed Output"
+    symbol: "y"
+    unit: "dimensionless"
+    type: "dependent"
+    default_value: 1
+    description: "Primary dependent outcome variable"
+invariants: []
+benchmarks:
+  - id: "bm-initial-baseline"
+    name: "Initial Baseline Benchmark"
+    inputs:
+      param: 1
+    expected_outputs:
+      output: 1
+    tolerance_percent: 0.1
+monotonicity_rules: []
+numerical_method:
+  integrator: "analytical"
+  dt_seconds: 0.016

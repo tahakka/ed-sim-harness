@@ -1,0 +1,24 @@
+cognitive_load_strategy: "progressive_disclosure"
+target_audience:
+  grade_level: "High School"
+  prior_knowledge:
+    - "Introductory scientific concepts"
+scaffolding_stages:
+  - id: "stage-1"
+    title: "Exploration"
+    instruction: "Observe how changing the primary control affects the phenomenon."
+    active_variables: ["param"]
+    goal: "Discover empirical relationships"
+    success_criteria: "Student tests parameter variation."
+misconceptions:
+  - id: "misc-initial"
+    misconception: "Intuitive misconception to be challenged by simulation behavior."
+    trigger_condition: "param == 0"
+    intervention_text: "Targeted feedback addressing the intuitive student assumption."
+default_student_view:
+  max_visible_controls: 3
+  show_graph_default: false
+  allow_direct_manipulation: true
+teacher_mode_features:
+  - "numerical_readout"
+  - "pause_step_controls"

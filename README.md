@@ -22,55 +22,121 @@ If you are an AI coding agent (Antigravity, Claude, Cursor, Copilot, etc.) openi
 
 ---
 
-## 🚀 Quick Start for Teachers & Developers
+## 🚀 Quick Start & How to Use This Harness
 
-### 1. Installation
-```bash
-# Install dependencies across all workspace packages
-pnpm install
+This repository is designed for **pair-programming with an autonomous AI coding agent** (Antigravity, Cursor, Claude Code, etc.) to build verifiable, mathematically sound educational simulations.
+
+Follow this 5-step workflow:
+
+---
+
+### Step 1: Add Knowledge Bank / Context Materials (Where to Put Your Files)
+
+You do **not** need to feed entire massive textbooks to the agent at once. Organize materials into two tiers:
+
+1. **Curriculum / Textbooks (Modular, Unit-by-Unit)**:
+   Place national standards, syllabi, or textbook chapters in:
+   ```text
+   course-packs/<curriculum-name>/<unit-slug>/
+   ```
+   *Example*: `course-packs/meb-fizik-11/unite-01-kuvvet-ve-hareket/atislar.md` (Markdown, PDF, DOCX, or YAML). Keeping them modular unit-by-unit prevents LLM context bloat and enables precision retrieval.
+
+2. **Project-Specific Notes & Worksheets**:
+   For teacher notes, problem sets, or custom lab guidelines specific to one simulation:
+   ```text
+   projects/<project-name>/context/
+   ```
+   *CLI Helper*: You can also run `pnpm simharness context add path/to/notes.md`.
+
+---
+
+### Step 2: Choose Your Starting Path (Scratch vs. Template)
+
+You are **never forced to use pre-built templates**. You can start completely from scratch or pick a starter:
+
+- **Path A: Start from Scratch / Blank (Recommended for unique ideas)**:
+  ```bash
+  # Creates a clean, minimalist skeleton (package.json, minimal index.html, empty src/main.ts, spec templates)
+  pnpm simharness new my-simulation --blank
+  ```
+  *Alternatively*, you can skip the CLI command entirely and simply prompt the agent to scaffold a brand-new project under `projects/<name>/` directly based on your interview!
+
+- **Path B: Start from a Pre-built Template (Quick acceleration)**:
+  ```bash
+  # Mechanical / 2D Canvas:
+  pnpm simharness new my-projectile --template html5-2d-canvas
+
+  # Optics / Wave / SVG Ray Tracing:
+  pnpm simharness new my-optics --template html5-svg
+
+  # 3D / WebXR Spatial Mechanics:
+  pnpm simharness new my-orbit --template webxr-three
+  ```
+
+---
+
+### Step 3: Prompt the AI Agent — The Interview-First Workflow
+
+> [!IMPORTANT]
+> **Core Rule**: The agent must **always interview the teacher first** to clarify requirements, learning objectives, and student misconceptions before writing or editing simulation code.
+
+Copy and paste one of these starter prompts into your agent's chat:
+
+#### 💬 Starter Prompt 1: Starting from a Raw Idea (Scratch / No Template)
+```text
+I want to create a brand-new educational simulation for [TOPIC, e.g., Photoelectric Effect] for [GRADE LEVEL, e.g., 11th Grade High School].
+Do NOT write renderer code yet.
+Follow the AGENT_BOOTSTRAP.md protocol:
+1. First, interview me about my pedagogical goals, the core phenomenon to observe, independent/dependent variables, and student misconceptions.
+2. Draft brief.yaml and the canonical specifications in projects/<name>/specs/.
+3. Wait for my approval on the specs before writing any simulation code.
 ```
 
-### 2. Check Repository Status & Run Health Diagnostics
-```bash
-# Display repository state, active project, and task memory
-pnpm simharness status
+#### 💬 Starter Prompt 2: Starting from Curriculum Documents / Textbook Unit
+```text
+I want to build a simulation based on the curriculum unit located at:
+course-packs/meb-fizik-11/unite-01-kuvvet-ve-hareket/atislar.md
+Do NOT write code yet.
+1. Read only this specific unit file to extract the learning objectives, formulas, and student misconceptions.
+2. Interview me with 2-3 clarifying questions regarding the interaction design and visual layout.
+3. Generate the canonical specs in projects/<name>/specs/ conforming to harness schemas and wait for my review.
+```
 
-# Perform comprehensive environment, schema, and dependency diagnostics
+#### 💬 Starter Prompt 3: Building or Modifying an Existing Simulation
+```text
+We are working on simulation project "[PROJECT_NAME]".
+1. Run `pnpm simharness status` and inspect `.project/current-work.yaml` and `.project/decisions.yaml` to recover current state.
+2. Review the canonical specs in projects/[PROJECT_NAME]/specs/.
+3. Ask me what specific pedagogical or interaction improvement we should tackle next.
+```
+
+---
+
+### Step 4: Verification & Testing Workflow
+
+As the agent builds the simulation, verify correctness using the gate runner:
+
+```bash
+# 1. Check workspace health, memory integrity, and schema compliance
 pnpm simharness doctor
-```
 
-### 3. Scaffold a New Simulation
-```bash
-# Create a new simulation from starter templates:
-# Templates available: html5-2d-canvas, html5-svg, webxr-three
-pnpm simharness new my-pendulum --template html5-2d-canvas
-```
-
-### 4. Run the Validation Gates (G0 through G7)
-```bash
+# 2. Execute automated validation gates G0 through G7 on project specifications
 pnpm simharness validate [project-name]
-```
 
-### 5. Run the Test Suites
-```bash
-# Run all scientific invariant, benchmark, and math tests
+# 3. Run scientific benchmark, invariant conservation, and math tests
 pnpm simharness test science
 
-# Run all Playwright browser, UI area (>= 70%), and layout tests
-pnpm simharness test browser
+# 4. Audit UI heuristics (>= 70% phenomenon area, <= 5 controls, <= 1 panel, WCAG AA)
+pnpm simharness audit ui [project-name]
 ```
 
-### 6. Audit UI/UX & Dependencies
-```bash
-# Verify >= 70% phenomenon area, <= 5 controls, <= 1 persistent panel
-pnpm simharness audit ui
+---
 
-# Audit runtime packages against native-first dependency policies
-pnpm simharness deps inspect
-```
+### Step 5: Certify & Release
 
-### 7. Compile Release Certification Report
+Once all gates pass green:
 ```bash
+# Runs full G0-G7 release audit and compiles release-report.html
 pnpm simharness release [project-name]
 ```
 

@@ -350,7 +350,8 @@ export async function runDoctor(options: { fix?: boolean } = {}): Promise<Doctor
     { rel: "course-packs", name: "course-packs" },
     { rel: "templates/html5-2d-canvas", name: "template: canvas-2d" },
     { rel: "templates/html5-svg", name: "template: svg" },
-    { rel: "templates/webxr-three", name: "template: webxr" }
+    { rel: "templates/webxr-three", name: "template: webxr" },
+    { rel: "templates/blank", name: "template: blank" }
   ];
 
   for (const pkg of requiredPackages) {

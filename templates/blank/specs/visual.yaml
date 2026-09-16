@@ -1,0 +1,21 @@
+viewport_budget:
+  min_phenomenon_area_percent: 75
+  max_persistent_panels: 1
+  aspect_ratio_behavior: "responsive_fill"
+color_system:
+  primary_token: "#2563eb"
+  surface_token: "#ffffff"
+  canvas_background: "#f8fafc"
+  high_contrast_support: true
+  colorblind_safe_palette: true
+visual_vectors: []
+coordinate_system:
+  origin: "center"
+  x_axis:
+    label: "X"
+    unit: "dimensionless"
+    positive_direction: "right"
+  y_axis:
+    label: "Y"
+    unit: "dimensionless"
+    positive_direction: "up"
