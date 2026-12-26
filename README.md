@@ -252,3 +252,15 @@ When teacher notes, curricula, or general LLM knowledge conflict, the harness st
 
 > [!NOTE]
 > Informal teacher notes can never silently violate physical or scientific laws. Pedagogical simplifications (e.g. rounding $g = 10\text{ m/s}^2$ or $n_{\text{air}} = 1.0$) must be formally recorded as an accepted decision with rationale.
+
+## Proje hafızası — TahaMCP v1.0
+
+Ortak proje hafızası protokolü: TahaMCP v1.0 (sahip yönetimli).
+
+- [Ajan başlangıcı](AGENTS.md)
+- [Proje durumu](STATUS.md)
+- [Bağlam ve dosya dizini](INDEX.md)
+- [Kararlar](DECISIONS.md)
+- [Medya kayıtları](MEDIA.md)
+
+Mevcut proje kuralları, iş emirleri ve teknik kaynaklar geçerlidir. Bu bölüm bir dağıtım veya ürün sürümü değişikliği değildir.

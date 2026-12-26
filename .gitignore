@@ -33,3 +33,6 @@ Thumbs.db
 !.vscode/settings.json
 !.vscode/extensions.json
 .idea/
+
+# TahaMCP: Drive media (local sync; do not commit)
+/Medya/
